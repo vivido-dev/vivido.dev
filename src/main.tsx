@@ -13,7 +13,7 @@ import VividaPage from './pages/VividaPage'
 import VividoPage from './pages/VividoPage'
 import VvmuxPage from './pages/VvmuxPage'
 import VvmuxPluginsPage from './pages/VvmuxPluginsPage'
-import ViviPage from './pages/ViviPage'
+import VyuPage from './pages/VyuPage'
 import VvrdPage from './pages/VvrdPage'
 import NotFound from './pages/NotFound'
 
@@ -36,7 +36,7 @@ createRoot(document.getElementById('root')!).render(
             <Route path="vivido" element={<VividoPage />} />
             <Route path="vvmux" element={<VvmuxPage />} />
             <Route path="vvmux/plugins" element={<VvmuxPluginsPage />} />
-            <Route path="vivi" element={<ViviPage />} />
+            <Route path="vyu" element={<VyuPage />} />
             <Route path="vvrd" element={<VvrdPage />} />
             <Route path="*" element={<NotFound />} />
           </Route>

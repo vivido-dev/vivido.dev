@@ -52,11 +52,11 @@ const CORE: SuiteTool[] = [
     group: 'terminal',
   },
   {
-    id: 'vivi',
-    name: 'Vivi',
-    command: 'vivi clip.mkv',
+    id: 'vyu',
+    name: 'Vyu',
+    command: 'vyu clip.mkv',
     status: 'stable',
-    href: '/vivi',
+    href: '/vyu',
     group: 'producer',
   },
 ]

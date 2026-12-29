@@ -82,8 +82,8 @@ export default function Tutorials() {
       <DocSectionBlock id="first-image" title={titles.firstImage}>
         <p>{t.firstImage.run}</p>
         <div className="my-6 space-y-3">
-          <CopyCommand command="cargo install vivi" />
-          <CopyCommand command="vivi photo.jpg" />
+          <CopyCommand command="cargo install vyu" />
+          <CopyCommand command="vyu photo.jpg" />
         </div>
         <p><Rich text={t.firstImage.formats} /></p>
         <p><Rich text={t.firstImage.noEndpoint} /></p>
@@ -91,8 +91,8 @@ export default function Tutorials() {
 
       <DocSectionBlock id="video" title={titles.video}>
         <div className="my-6 space-y-3">
-          <CopyCommand command="vivi clip.mkv" />
-          <CopyCommand command="vivi song.flac" />
+          <CopyCommand command="vyu clip.mkv" />
+          <CopyCommand command="vyu song.flac" />
         </div>
         <p>{t.video.clock}</p>
         <p>{t.video.canonical}</p>
@@ -102,7 +102,7 @@ export default function Tutorials() {
         <p><Rich text={t.vvssh.start} /></p>
         <div className="my-6 space-y-3">
           <CopyCommand command="vvssh user@host" />
-          <CopyCommand command="vivi /var/log/render/frame-0042.png" prompt="remote $" />
+          <CopyCommand command="vyu /var/log/render/frame-0042.png" prompt="remote $" />
         </div>
         <p>{t.vvssh.arrives}</p>
         <h3>{t.vvssh.heavyTitle}</h3>

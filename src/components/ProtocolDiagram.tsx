@@ -119,7 +119,7 @@ export default function ProtocolDiagram({ className = '' }: { className?: string
           role="img"
           aria-label={t.label}
         >
-          <Node x={LEFT_BOX} title={t.producer} lines={['vivi · vvcam', 'vvrd · vvland', t.ownCode]} />
+          <Node x={LEFT_BOX} title={t.producer} lines={['vyu · vvcam', 'vvrd · vvland', t.ownCode]} />
           <Node x={RIGHT_BOX} title="Vivido" lines={[t.presenter, 'Vello + wgpu', 'Metal/DX12/Vulkan']} />
 
           <Lane

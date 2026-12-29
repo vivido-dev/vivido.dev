@@ -9,8 +9,8 @@ import Reveal from '../components/Reveal'
 import { useT } from '../i18n/context'
 import Rich from '../i18n/Rich'
 
-export default function ViviPage() {
-  const { common, vivi: t } = useT()
+export default function VyuPage() {
+  const { common, vyu: t } = useT()
   const formats = [
     [common.video, 'H.264 · HEVC · VP9 · AV1'],
     [common.audio, 'MP3 · AAC · ALAC · Opus · Vorbis · FLAC · PCM · WAV'],
@@ -25,12 +25,12 @@ export default function ViviPage() {
         lede={t.lede}
         actions={<GithubButton repo="vivi" />}
         aside={
-          <TerminalWindow title="vivido — vivi">
-            <p><span className="term-prompt">~/pics</span> <span className="term-path">$</span> vivi ridgeline.png</p>
+          <TerminalWindow title="vivido — vyu">
+            <p><span className="term-prompt">~/pics</span> <span className="term-path">$</span> vyu ridgeline.png</p>
             <div className="my-3">
               <MediaSurface kind="image" badge="PNG · original bytes" ratio="16/9" />
             </div>
-            <p><span className="term-prompt">~/pics</span> <span className="term-path">$</span> vivi song.flac</p>
+            <p><span className="term-prompt">~/pics</span> <span className="term-path">$</span> vyu song.flac</p>
             <p className="term-out">flac 44.1 kHz stereo · canonical init</p>
             <p className="term-out">playing — 0:42 / 3:18</p>
           </TerminalWindow>
@@ -71,7 +71,7 @@ export default function ViviPage() {
               ))}
             </dl>
             <div className="mt-8">
-              <CopyCommand command="cargo install vivi" />
+              <CopyCommand command="cargo install vyu" />
             </div>
             <p className="mt-4 text-xs leading-relaxed text-zinc-600">
               <Rich text={t.buildNote} codeClass="font-mono text-accent-300" />

@@ -9,7 +9,7 @@
 # Downloads the release installer for this machine, verifies its SHA-256 checksum, and runs it.
 # The default is the self-extracting .run, which works on any glibc distribution and needs no
 # root for a per-user install; --format deb or rpm installs the distribution package instead.
-# The installer carries vvmux, vivi, vvrd, vvssh, vvagent, vvland, vvpaint, and vvreceive.
+# The installer carries vvmux, vyu, vvrd, vvssh, vvagent, vvland, vvpaint, and vvreceive.
 
 set -eu
 

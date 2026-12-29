@@ -14,7 +14,7 @@ const NEXT = [
   { id: 'config', to: '/config' },
   { id: 'docs', to: '/docs' },
   { id: 'vvmux', to: '/vvmux' },
-  { id: 'vivi', to: '/vivi' },
+  { id: 'vyu', to: '/vyu' },
 ] as const
 
 export default function VividoPage() {
@@ -37,7 +37,7 @@ export default function VividoPage() {
         }
         aside={
           <TerminalWindow title="vivido — zsh — 110x32">
-            <p><span className="term-prompt">~/media</span> <span className="term-path">$</span> vivi orbit.mkv</p>
+            <p><span className="term-prompt">~/media</span> <span className="term-path">$</span> vyu orbit.mkv</p>
             <p className="term-out">h264 1920x1080 · opus 48 kHz stereo</p>
             <p className="term-out">prebuffer 480 ms · clock linked</p>
             <div className="my-3">

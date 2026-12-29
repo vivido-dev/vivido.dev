@@ -17,21 +17,21 @@ ${comment('# ', notes.check)}
 test -n "$VIVID_ENDPOINT_CONTROL" && echo "Vivid is available"
 
 ${comment('# ', notes.show)}
-cargo install vivi
-vivi photo.png`
+cargo install vyu
+vyu photo.png`
 
 const remoteSample = (notes: Copy['remote']['sample']) => `${comment('# ', notes.remote)}
 vvssh user@host
 
 ${comment('# ', notes.onHost)}
-vivi screenshot.png     # ${notes.appears}
+vyu screenshot.png      # ${notes.appears}
 
 ${comment('# ', notes.separate)}
 vvssh --separate-media-transport user@host`
 
 const nestedSample = (notes: Copy['remote']['sample']) => `${comment('# ', notes.nested)}
 vvmux new -s build
-vivi clip.mkv           # ${notes.renders}
+vyu clip.mkv            # ${notes.renders}
 
 ${comment('# ', notes.detach)}
 vvmux detach

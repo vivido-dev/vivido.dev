@@ -8,7 +8,7 @@ const columns = ({ nav, footer }: Messages): { heading: string; links: { label: 
       { label: 'Vivido', to: '/vivido' },
       { label: 'Vivida', to: '/vivida' },
       { label: 'vvmux', to: '/vvmux' },
-      { label: 'Vivi', to: '/vivi' },
+      { label: 'Vyu', to: '/vyu' },
       { label: 'vvrd', to: '/vvrd' },
       { label: footer.vvmuxPlugins, to: '/vvmux/plugins' },
     ],

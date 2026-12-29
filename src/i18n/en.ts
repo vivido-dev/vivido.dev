@@ -20,7 +20,7 @@ const en = {
       vivido: 'The GPU terminal emulator',
       vivida: 'Workspaces for you and your agents',
       vvmux: 'Detachable, media-aware multiplexer',
-      vivi: 'Play media from the command line',
+      vyu: 'Play media from the command line',
       vvrd: 'Read PDFs and documents in the terminal',
       plugins: 'The vvmux marketplace',
     },
@@ -88,10 +88,10 @@ const en = {
       description:
         'Manifest-driven agent providers, integrations, panes, and workflows for vvmux. Permissions are shown before installation.',
     },
-    '/vivi': {
-      title: 'Vivi — Play images, video, and audio from your terminal',
+    '/vyu': {
+      title: 'Vyu — Play images, video, and audio from your terminal',
       description:
-        'The Vivid Protocol 1.5 command-line producer. vivi photo.png, vivi clip.mkv, vivi song.mp3 — locally, through vvmux, or over vvssh.',
+        'The Vivid Protocol 1.5 command-line producer. vyu photo.png, vyu clip.mkv, vyu song.mp3 — locally, through vvmux, or over vvssh.',
     },
     '/vvrd': {
       title: 'vvrd — Read PDF, EPUB, and Office documents in your terminal',
@@ -130,7 +130,7 @@ const en = {
     },
     windows: {
       headline: 'Signed suite installer',
-      note: 'One installer puts Vivido, Vivida, vvmux, vivi, vvrd, and vvssh on your PATH. Renders with DirectX 12.',
+      note: 'One installer puts Vivido, Vivida, vvmux, vyu, vvrd, and vvssh on your PATH. Renders with DirectX 12.',
       download: 'Download the .exe',
     },
     linux: {
@@ -152,7 +152,7 @@ const en = {
       vivida: 'Workspaces, tabs, and splits of native Vivido panes — a home for your projects and agents.',
       vvmux: 'Detachable multiplexer. Media survives detach and re-attach, from another machine.',
       vvbox: 'A terminal shell you can talk to. Panes in tabs and splits, driven by a chat panel.',
-      vivi: 'Play an image, a video, or a track from the command line. The fastest way to see Vivid work.',
+      vyu: 'Play an image, a video, or a track from the command line. The fastest way to see Vivid work.',
       vvrd: 'Read PDF, EPUB, Markdown, Mermaid, and Office documents full-screen, in the terminal.',
       vvpaint: 'Paint and annotate over an image without leaving the terminal. Keyboard-first.',
       vvcam: 'Stream a connected camera into the terminal, encoded as H.264. Works over SSH too.',
@@ -187,9 +187,9 @@ const en = {
       title: 'Three commands. No configuration.',
       lede: 'Install Vivido, open it, and run one of these. There is no setup step, no escape-sequence probing, and nothing to enable.',
       captions: {
-        'vivi photo.jpg': 'An image, inline, at full resolution.',
-        'vivi clip.mkv': 'H.264 video with linked audio, playing in the grid.',
-        'vvssh user@host': 'Then run vivi there. The picture arrives here.',
+        'vyu photo.jpg': 'An image, inline, at full resolution.',
+        'vyu clip.mkv': 'H.264 video with linked audio, playing in the grid.',
+        'vvssh user@host': 'Then run vyu there. The picture arrives here.',
       },
     },
     pty: {
@@ -211,7 +211,7 @@ const en = {
       },
       ssh: {
         title: 'Media over SSH',
-        body: '`vvssh` forwards your Vivid endpoint into the remote shell. Run `vivi` on the server; the picture appears on your laptop. No X forwarding, no copying files.',
+        body: '`vvssh` forwards your Vivid endpoint into the remote shell. Run `vyu` on the server; the picture appears on your laptop. No X forwarding, no copying files.',
         note: 'The root secret moves over a protected stdin channel into an owner-only file. It never appears in an SSH or remote-shell argument.',
       },
       automation: {
@@ -271,7 +271,7 @@ const en = {
     install: {
       eyebrow: 'Get started',
       title: 'Install the suite.',
-      lede: 'Vivido ships with vvssh. On Windows and macOS the signed installer brings Vivida, vvmux, vivi, and vvrd along with it.',
+      lede: 'Vivido ships with vvssh. On Windows and macOS the signed installer brings Vivida, vvmux, vyu, and vvrd along with it.',
       body: 'Everything is free and Apache-2.0 licensed. If you would rather build from source, the repository is a set of Cargo projects — each one builds on its own.',
       browse: 'Browse the source',
     },
@@ -327,7 +327,7 @@ const en = {
       config: { label: 'vivido.toml reference', blurb: 'Every section, with its built-in defaults.' },
       docs: { label: 'The automation surface', blurb: 'What vivido msg can observe and drive.' },
       vvmux: { label: 'vvmux', blurb: 'Detach a session and keep the media.' },
-      vivi: { label: 'Vivi', blurb: 'The quickest way to put media on screen.' },
+      vyu: { label: 'Vyu', blurb: 'The quickest way to put media on screen.' },
     },
   },
 
@@ -433,16 +433,16 @@ const en = {
     viewSource: 'View source',
   },
 
-  vivi: {
-    eyebrow: 'Vivi · Vivid 1.5 producer',
+  vyu: {
+    eyebrow: 'Vyu · Vivid 1.5 producer',
     title: 'The shortest path from a file to ==your terminal.==',
-    lede: 'Vivi inspects images and any FFmpeg-supported media, then submits it to a Vivid presenter. It handles full-duplex control, flow control, prebuffering, visibility, and keyframe recovery, so all you type is a filename.',
+    lede: 'Vyu inspects images and any FFmpeg-supported media, then submits it to a Vivid presenter. It handles full-duplex control, flow control, prebuffering, visibility, and keyframe recovery, so all you type is a filename.',
     usageTitle: 'Four ways you will actually use it.',
     usage: {
-      'vivi photo.png': 'One image, placed inline in the grid.',
-      'vivi clip.mkv': 'Video with its audio track, clocked together.',
-      'vivi song.mp3': 'Audio only — no window, no player.',
-      'vivi -z 1.5 photo.webp clip.mp4': 'A playlist, scaled to 150%.',
+      'vyu photo.png': 'One image, placed inline in the grid.',
+      'vyu clip.mkv': 'Video with its audio track, clocked together.',
+      'vyu song.mp3': 'Audio only — no window, no player.',
+      'vyu -z 1.5 photo.webp clip.mp4': 'A playlist, scaled to 150%.',
     },
     featuresHeading: 'What it handles',
     features: [
@@ -454,7 +454,7 @@ const en = {
       'Flow control, visibility pause and resume, prebuffering, and keyframe recovery',
     ],
     formatsHeading: 'Supported formats',
-    buildNote: 'Vivi needs FFmpeg development libraries at build time. On macOS that is `brew install ffmpeg pkg-config`.',
+    buildNote: 'Vyu needs FFmpeg development libraries at build time. On macOS that is `brew install ffmpeg pkg-config`.',
   },
 
   vvrd: {
@@ -518,7 +518,7 @@ const en = {
     },
     quickstart: {
       packages:
-        'Vivido is one Cargo package that installs both the terminal and `vvssh`. Vivi is a separate package, because you do not need a media producer to use a terminal.',
+        'Vivido is one Cargo package that installs both the terminal and `vvssh`. Vyu is a separate package, because you do not need a media producer to use a terminal.',
       discovery:
         'Vivido exports `VIVID_ENDPOINT_CONTROL` and a per-window root secret into every shell it starts. A producer discovers the endpoint from the environment — there is nothing to configure and no port to pick.',
       installer:
@@ -531,7 +531,7 @@ const en = {
     },
     model: {
       roles:
-        'A **producer** submits media. A **presenter** validates, places, renders, and plays it. Vivido is the reference presenter; Vivi, vvcam, vvrd, vvland, and your own code are producers.',
+        'A **producer** submits media. A **presenter** validates, places, renders, and plays it. Vivido is the reference presenter; Vyu, vvcam, vvrd, vvland, and your own code are producers.',
       lanesTitle: 'Two lanes, not one',
       lanes:
         'Ordinary terminal I/O stays on the PTY. Images, encoded video, and audio ride authenticated side channels. Media bytes never travel through the PTY — only a bounded, authenticated anchor marker does, which is how the presenter knows where in the text a surface belongs.',
@@ -589,11 +589,11 @@ const en = {
     },
     remote: {
       plainSsh:
-        'Plain `ssh` is not enough: the remote shell cannot reach your local endpoint, and OpenSSH does not copy the discovery variables across. Vivi will tell you so rather than fail obscurely.',
+        'Plain `ssh` is not enough: the remote shell cannot reach your local endpoint, and OpenSSH does not copy the discovery variables across. Vyu will tell you so rather than fail obscurely.',
       vvssh:
         '`vvssh` is the wrapper that fixes it. On a POSIX server it creates remote Unix-socket listeners; on a Windows server it reverse-forwards loopback TCP instead. Non-loopback TCP endpoints are rejected. The root secret moves over a protected stdin setup connection into an owner-only temporary file that the login shell reads and deletes — it never appears in an SSH or remote-shell argument.',
       requirements:
-        'A POSIX server needs `AllowStreamLocalForwarding`; a Windows server needs `AllowTcpForwarding`. The remote host needs `vivi` installed, but no display server and no audio device.',
+        'A POSIX server needs `AllowStreamLocalForwarding`; a Windows server needs `AllowTcpForwarding`. The remote host needs `vyu` installed, but no display server and no audio device.',
       tabs: { remote: 'Remote', nested: 'Nested' },
       sample: {
         remote: 'Media over SSH. Run this from a shell inside Vivido.',
@@ -616,7 +616,7 @@ const en = {
         vivid_sdk: 'The full-duplex SDK. The crate root is the producer; the presenter role sits behind a feature flag.',
         vivid_gateway: 'The re-origination core, for gateways that terminate a session and originate a new one.',
         vivido: 'The terminal emulator and reference presenter, plus vvssh.',
-        vivi: 'The command-line media producer.',
+        vyu: 'The command-line media producer.',
         vvmux: 'The detachable multiplexer, with a virtual presenter per pane.',
         vivida: 'The workspace shell that embeds Vivido panes.',
       },
@@ -752,11 +752,11 @@ const en = {
       producer: 'Your own producer',
     },
     firstImage: {
-      run: 'Open Vivido, then run Vivi against any image file. That is the whole tutorial — there is no setup step.',
+      run: 'Open Vivido, then run Vyu against any image file. That is the whole tutorial — there is no setup step.',
       formats:
-        'PNG and JPEG are submitted as their original bytes; other formats are converted to RGBA first. Scale the result with `-z`, and pass several files to step through them: `vivi -z 1.5 a.webp b.png`.',
+        'PNG and JPEG are submitted as their original bytes; other formats are converted to RGBA first. Scale the result with `-z`, and pass several files to step through them: `vyu -z 1.5 a.webp b.png`.',
       noEndpoint:
-        'If Vivi reports that `VIVID_ENDPOINT_CONTROL` is not set, you are not in a Vivido shell. That message is the intended behaviour, not a bug — use `--dry-run` to inspect a file without a presenter.',
+        'If Vyu reports that `VIVID_ENDPOINT_CONTROL` is not set, you are not in a Vivido shell. That message is the intended behaviour, not a bug — use `--dry-run` to inspect a file without a presenter.',
     },
     video: {
       clock:
@@ -766,7 +766,7 @@ const en = {
     },
     vvssh: {
       start:
-        'Start from a shell *inside* Vivido, and use `vvssh` instead of `ssh`. Install `vivi` on the remote host; it needs no display server and no audio device.',
+        'Start from a shell *inside* Vivido, and use `vvssh` instead of `ssh`. Install `vyu` on the remote host; it needs no display server and no audio device.',
       arrives: 'The picture appears on your laptop. Nothing was copied, and no X forwarding was involved.',
       heavyTitle: 'When media is heavy',
       heavy:

@@ -14,7 +14,7 @@ const ja: Messages = {
       vivido: 'GPUターミナルエミュレーター',
       vivida: 'あなたとエージェントのためのワークスペース',
       vvmux: 'デタッチ可能でメディア対応のマルチプレクサー',
-      vivi: 'コマンドラインからメディアを再生',
+      vyu: 'コマンドラインからメディアを再生',
       vvrd: 'ターミナルでPDFや各種ドキュメントを読む',
       plugins: 'vvmuxマーケットプレイス',
     },
@@ -82,10 +82,10 @@ const ja: Messages = {
       description:
         'vvmux向けの、マニフェスト駆動のエージェントプロバイダー・インテグレーション・ペイン・ワークフロー。インストール前に権限が表示されます。',
     },
-    '/vivi': {
-      title: 'Vivi — ターミナルから画像・動画・音声を再生',
+    '/vyu': {
+      title: 'Vyu — ターミナルから画像・動画・音声を再生',
       description:
-        'Vivid Protocol 1.5のコマンドラインプロデューサー。vivi photo.png、vivi clip.mkv、vivi song.mp3を、ローカルでも、vvmux経由でも、vvssh越しでも。',
+        'Vivid Protocol 1.5のコマンドラインプロデューサー。vyu photo.png、vyu clip.mkv、vyu song.mp3を、ローカルでも、vvmux経由でも、vvssh越しでも。',
     },
     '/vvrd': {
       title: 'vvrd — ターミナルでPDF・EPUB・Office文書を読む',
@@ -124,7 +124,7 @@ const ja: Messages = {
     },
     windows: {
       headline: '署名付きスイートインストーラー',
-      note: 'インストーラーひとつで、Vivido、Vivida、vvmux、vivi、vvrd、vvsshがPATHに追加されます。DirectX 12で描画します。',
+      note: 'インストーラーひとつで、Vivido、Vivida、vvmux、vyu、vvrd、vvsshがPATHに追加されます。DirectX 12で描画します。',
       download: '.exeをダウンロード',
     },
     linux: {
@@ -146,7 +146,7 @@ const ja: Messages = {
       vivida: 'ネイティブのVividoペインによるワークスペース・タブ・分割。プロジェクトとエージェントの拠点です。',
       vvmux: 'デタッチ可能なマルチプレクサー。別のマシンからでも、デタッチと再アタッチをまたいでメディアが生き続けます。',
       vvbox: '話しかけられるターミナルシェル。タブと分割に並ぶペインを、チャットパネルから操作します。',
-      vivi: 'コマンドラインから画像・動画・音声トラックを再生。Vividの動作を確かめる最短の方法です。',
+      vyu: 'コマンドラインから画像・動画・音声トラックを再生。Vividの動作を確かめる最短の方法です。',
       vvrd: 'PDF、EPUB、Markdown、Mermaid、Office文書を、ターミナルでフルスクリーン表示。',
       vvpaint: 'ターミナルを離れずに、画像の上に描いて注釈を付ける。キーボード中心の操作です。',
       vvcam: '接続したカメラの映像をH.264でエンコードしてターミナルへ配信。SSH越しでも動きます。',
@@ -181,9 +181,9 @@ const ja: Messages = {
       title: 'コマンドは3つ。設定は不要。',
       lede: 'Vividoをインストールして起動し、次のどれかを実行してください。セットアップの手順も、エスケープシーケンスによる検出も、有効化する項目もありません。',
       captions: {
-        'vivi photo.jpg': '画像を、フル解像度でインライン表示。',
-        'vivi clip.mkv': '音声と同期したH.264動画を、グリッドの中で再生。',
-        'vvssh user@host': '接続先でviviを実行すると、映像は手元に届きます。',
+        'vyu photo.jpg': '画像を、フル解像度でインライン表示。',
+        'vyu clip.mkv': '音声と同期したH.264動画を、グリッドの中で再生。',
+        'vvssh user@host': '接続先でvyuを実行すると、映像は手元に届きます。',
       },
     },
     pty: {
@@ -205,7 +205,7 @@ const ja: Messages = {
       },
       ssh: {
         title: 'SSH越しのメディア',
-        body: '`vvssh`は、Vividエンドポイントをリモートシェルへ転送します。サーバーで`vivi`を実行すれば、映像は手元のノートPCに表示されます。X転送もファイルのコピーも不要です。',
+        body: '`vvssh`は、Vividエンドポイントをリモートシェルへ転送します。サーバーで`vyu`を実行すれば、映像は手元のノートPCに表示されます。X転送もファイルのコピーも不要です。',
         note: 'ルートシークレットは保護されたstdinチャネルを通り、所有者のみがアクセスできるファイルに渡されます。SSHやリモートシェルの引数に現れることはありません。',
       },
       automation: {
@@ -265,7 +265,7 @@ const ja: Messages = {
     install: {
       eyebrow: 'はじめる',
       title: 'スイートをインストール。',
-      lede: 'Vividoにはvvsshが同梱されています。WindowsとmacOSでは、署名付きインストーラーがVivida、vvmux、vivi、vvrdもまとめて導入します。',
+      lede: 'Vividoにはvvsshが同梱されています。WindowsとmacOSでは、署名付きインストーラーがVivida、vvmux、vyu、vvrdもまとめて導入します。',
       body: 'すべて無料で、Apache-2.0ライセンスです。ソースからビルドしたい場合、リポジトリはCargoプロジェクトの集まりになっており、それぞれ単独でビルドできます。',
       browse: 'ソースを見る',
     },
@@ -320,7 +320,7 @@ const ja: Messages = {
       config: { label: 'vivido.tomlリファレンス', blurb: '全セクションと、その組み込みデフォルト値。' },
       docs: { label: '自動化インターフェース', blurb: 'vivido msgで観測・操作できること。' },
       vvmux: { label: 'vvmux', blurb: 'セッションをデタッチしても、メディアはそのまま。' },
-      vivi: { label: 'Vivi', blurb: 'メディアを画面に出す、いちばん手軽な方法。' },
+      vyu: { label: 'Vyu', blurb: 'メディアを画面に出す、いちばん手軽な方法。' },
     },
   },
 
@@ -426,16 +426,16 @@ const ja: Messages = {
     viewSource: 'ソースを見る',
   },
 
-  vivi: {
-    eyebrow: 'Vivi · Vivid 1.5プロデューサー',
+  vyu: {
+    eyebrow: 'Vyu · Vivid 1.5プロデューサー',
     title: 'ファイルから==あなたのターミナル==への最短経路。',
-    lede: 'Viviは、画像やFFmpegが扱えるあらゆるメディアを調べ、Vividプレゼンターに送ります。全二重の制御、フロー制御、プリバッファ、可視性、キーフレーム復帰まで面倒を見るので、あなたが打つのはファイル名だけです。',
+    lede: 'Vyuは、画像やFFmpegが扱えるあらゆるメディアを調べ、Vividプレゼンターに送ります。全二重の制御、フロー制御、プリバッファ、可視性、キーフレーム復帰まで面倒を見るので、あなたが打つのはファイル名だけです。',
     usageTitle: '実際によく使う4つの使い方。',
     usage: {
-      'vivi photo.png': '画像を1枚、グリッドの中にインライン表示。',
-      'vivi clip.mkv': '動画と音声トラックを、同じクロックで再生。',
-      'vivi song.mp3': '音声のみ。ウィンドウもプレーヤーも不要です。',
-      'vivi -z 1.5 photo.webp clip.mp4': 'プレイリストを150%に拡大して再生。',
+      'vyu photo.png': '画像を1枚、グリッドの中にインライン表示。',
+      'vyu clip.mkv': '動画と音声トラックを、同じクロックで再生。',
+      'vyu song.mp3': '音声のみ。ウィンドウもプレーヤーも不要です。',
+      'vyu -z 1.5 photo.webp clip.mp4': 'プレイリストを150%に拡大して再生。',
     },
     featuresHeading: '対応していること',
     features: [
@@ -447,7 +447,7 @@ const ja: Messages = {
       'フロー制御、可視性に応じた一時停止と再開、プリバッファ、キーフレーム復帰',
     ],
     formatsHeading: '対応フォーマット',
-    buildNote: 'Viviのビルドには、FFmpegの開発用ライブラリが必要です。macOSでは`brew install ffmpeg pkg-config`で導入できます。',
+    buildNote: 'Vyuのビルドには、FFmpegの開発用ライブラリが必要です。macOSでは`brew install ffmpeg pkg-config`で導入できます。',
   },
 
   vvrd: {
@@ -511,7 +511,7 @@ const ja: Messages = {
     },
     quickstart: {
       packages:
-        'Vividoは、ターミナルと`vvssh`の両方をインストールするひとつのCargoパッケージです。Viviは別のパッケージになっています。ターミナルを使うのに、メディアプロデューサーは必要ないからです。',
+        'Vividoは、ターミナルと`vvssh`の両方をインストールするひとつのCargoパッケージです。Vyuは別のパッケージになっています。ターミナルを使うのに、メディアプロデューサーは必要ないからです。',
       discovery:
         'Vividoは、起動するすべてのシェルに`VIVID_ENDPOINT_CONTROL`とウィンドウごとのルートシークレットをエクスポートします。プロデューサーは環境変数からエンドポイントを検出するので、設定することも、ポートを選ぶこともありません。',
       installer:
@@ -524,7 +524,7 @@ const ja: Messages = {
     },
     model: {
       roles:
-        '**プロデューサー**はメディアを送ります。**プレゼンター**はそれを検証し、配置し、描画し、再生します。Vividoはリファレンスプレゼンターであり、Vivi、vvcam、vvrd、vvland、そしてあなた自身のコードがプロデューサーです。',
+        '**プロデューサー**はメディアを送ります。**プレゼンター**はそれを検証し、配置し、描画し、再生します。Vividoはリファレンスプレゼンターであり、Vyu、vvcam、vvrd、vvland、そしてあなた自身のコードがプロデューサーです。',
       lanesTitle: 'レーンは1本ではなく2本',
       lanes:
         '通常のターミナルI/OはPTYにとどまります。画像、エンコードされた動画、音声は認証済みのサイドチャネルを通ります。メディアのバイトがPTYを通ることはありません。通るのはサイズに上限のある認証済みアンカーマーカーだけで、プレゼンターはこれによって、サーフェスがテキスト中のどこに属するかを知ります。',
@@ -582,11 +582,11 @@ const ja: Messages = {
     },
     remote: {
       plainSsh:
-        '素の`ssh`では足りません。リモートシェルからはローカルのエンドポイントに届かず、OpenSSHは検出用の変数を引き継がないからです。Viviは、わかりにくい形で失敗するのではなく、その旨を伝えます。',
+        '素の`ssh`では足りません。リモートシェルからはローカルのエンドポイントに届かず、OpenSSHは検出用の変数を引き継がないからです。Vyuは、わかりにくい形で失敗するのではなく、その旨を伝えます。',
       vvssh:
         '`vvssh`は、それを解決するラッパーです。POSIXサーバーではリモートにUnixソケットのリスナーを作成し、Windowsサーバーでは代わりにループバックTCPをリバース転送します。ループバック以外のTCPエンドポイントは拒否されます。ルートシークレットは、保護されたstdinのセットアップ接続を通って所有者専用の一時ファイルに渡され、ログインシェルがそれを読み取って削除します。SSHやリモートシェルの引数に現れることはありません。',
       requirements:
-        'POSIXサーバーでは`AllowStreamLocalForwarding`、Windowsサーバーでは`AllowTcpForwarding`が必要です。リモートホストには`vivi`のインストールが必要ですが、ディスプレイサーバーもオーディオデバイスも不要です。',
+        'POSIXサーバーでは`AllowStreamLocalForwarding`、Windowsサーバーでは`AllowTcpForwarding`が必要です。リモートホストには`vyu`のインストールが必要ですが、ディスプレイサーバーもオーディオデバイスも不要です。',
       tabs: { remote: 'リモート', nested: 'ネスト' },
       sample: {
         remote: 'SSH越しのメディア。Vividoの中のシェルから実行します。',
@@ -609,7 +609,7 @@ const ja: Messages = {
         vivid_sdk: '全二重SDK。クレートのルートがプロデューサーで、プレゼンターのロールはフィーチャーフラグで有効にします。',
         vivid_gateway: '再オリジネーションのコア。セッションを終端し、新しいセッションを起点として開始するゲートウェイのためのものです。',
         vivido: 'ターミナルエミュレーター兼リファレンスプレゼンター。vvsshも含みます。',
-        vivi: 'コマンドラインのメディアプロデューサー。',
+        vyu: 'コマンドラインのメディアプロデューサー。',
         vvmux: 'ペインごとに仮想プレゼンターを持つ、デタッチ可能なマルチプレクサー。',
         vivida: 'Vividoペインを埋め込むワークスペースシェル。',
       },
@@ -743,11 +743,11 @@ const ja: Messages = {
       producer: '自分のプロデューサーを書く',
     },
     firstImage: {
-      run: 'Vividoを開き、好きな画像ファイルを指定してViviを実行します。チュートリアルはこれで全部です。セットアップの手順はありません。',
+      run: 'Vividoを開き、好きな画像ファイルを指定してVyuを実行します。チュートリアルはこれで全部です。セットアップの手順はありません。',
       formats:
-        'PNGとJPEGは元のバイト列のまま送られ、その他のフォーマットは先にRGBAへ変換されます。`-z`で表示倍率を変えられ、複数のファイルを渡せば順に表示できます：`vivi -z 1.5 a.webp b.png`。',
+        'PNGとJPEGは元のバイト列のまま送られ、その他のフォーマットは先にRGBAへ変換されます。`-z`で表示倍率を変えられ、複数のファイルを渡せば順に表示できます：`vyu -z 1.5 a.webp b.png`。',
       noEndpoint:
-        'Viviが`VIVID_ENDPOINT_CONTROL`が設定されていないと報告した場合、そこはVividoのシェルではありません。このメッセージはバグではなく意図した動作です。プレゼンターなしでファイルを調べるには`--dry-run`を使ってください。',
+        'Vyuが`VIVID_ENDPOINT_CONTROL`が設定されていないと報告した場合、そこはVividoのシェルではありません。このメッセージはバグではなく意図した動作です。プレゼンターなしでファイルを調べるには`--dry-run`を使ってください。',
     },
     video: {
       clock:
@@ -757,7 +757,7 @@ const ja: Messages = {
     },
     vvssh: {
       start:
-        'Vividoの**中**のシェルから始め、`ssh`の代わりに`vvssh`を使います。リモートホストには`vivi`をインストールしてください。ディスプレイサーバーもオーディオデバイスも必要ありません。',
+        'Vividoの**中**のシェルから始め、`ssh`の代わりに`vvssh`を使います。リモートホストには`vyu`をインストールしてください。ディスプレイサーバーもオーディオデバイスも必要ありません。',
       arrives: '映像は手元のノートPCに表示されます。何もコピーされておらず、X転送も使っていません。',
       heavyTitle: 'メディアが重いとき',
       heavy:

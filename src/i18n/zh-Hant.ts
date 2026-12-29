@@ -14,7 +14,7 @@ const zhHant: Messages = {
       vivido: 'GPU 終端機模擬器',
       vivida: '為你和你的代理程式打造的工作區',
       vvmux: '可卸離、懂媒體的終端機多工器',
-      vivi: '在命令列播放媒體',
+      vyu: '在命令列播放媒體',
       vvrd: '在終端機裡閱讀 PDF 與各種文件',
       plugins: 'vvmux 外掛市集',
     },
@@ -80,10 +80,10 @@ const zhHant: Messages = {
       title: 'vvmux 外掛 — 外掛市集',
       description: '由資訊清單驅動的代理程式提供者、整合、窗格與工作流程，專為 vvmux 設計。安裝前會先顯示所需權限。',
     },
-    '/vivi': {
-      title: 'Vivi — 在終端機裡播放圖片、影片與音訊',
+    '/vyu': {
+      title: 'Vyu — 在終端機裡播放圖片、影片與音訊',
       description:
-        'Vivid Protocol 1.5 的命令列生產端。vivi photo.png、vivi clip.mkv、vivi song.mp3——在本機、透過 vvmux 或經由 vvssh 都可以。',
+        'Vivid Protocol 1.5 的命令列生產端。vyu photo.png、vyu clip.mkv、vyu song.mp3——在本機、透過 vvmux 或經由 vvssh 都可以。',
     },
     '/vvrd': {
       title: 'vvrd — 在終端機裡閱讀 PDF、EPUB 與 Office 文件',
@@ -121,7 +121,7 @@ const zhHant: Messages = {
     },
     windows: {
       headline: '已簽署的套件安裝程式',
-      note: '一個安裝程式就能把 Vivido、Vivida、vvmux、vivi、vvrd 與 vvssh 加入你的 PATH。使用 DirectX 12 渲染。',
+      note: '一個安裝程式就能把 Vivido、Vivida、vvmux、vyu、vvrd 與 vvssh 加入你的 PATH。使用 DirectX 12 渲染。',
       download: '下載 .exe',
     },
     linux: {
@@ -143,7 +143,7 @@ const zhHant: Messages = {
       vivida: '由原生 Vivido 窗格組成的工作區、分頁與分割版面——你的專案與代理程式的家。',
       vvmux: '可卸離的多工器。卸離再重新連接後媒體依然存活，換一台機器也行。',
       vvbox: '一個可以對話的終端機外殼。分頁與分割中的窗格，由聊天面板驅動。',
-      vivi: '在命令列播放圖片、影片或音軌。體驗 Vivid 最快的方式。',
+      vyu: '在命令列播放圖片、影片或音軌。體驗 Vivid 最快的方式。',
       vvrd: '在終端機裡全螢幕閱讀 PDF、EPUB、Markdown、Mermaid 與 Office 文件。',
       vvpaint: '不必離開終端機就能在圖片上繪畫與標註。鍵盤優先。',
       vvcam: '把已連接的攝影機畫面以 H.264 編碼串流到終端機。透過 SSH 也能用。',
@@ -178,9 +178,9 @@ const zhHant: Messages = {
       title: '三道指令，無需設定。',
       lede: '安裝 Vivido，開啟它，然後執行下面任何一道指令。沒有設定步驟，沒有跳脫序列探測，也沒有什麼需要啟用。',
       captions: {
-        'vivi photo.jpg': '一張圖片，以完整解析度內嵌顯示。',
-        'vivi clip.mkv': 'H.264 影片連同同步的音訊，在終端機網格中播放。',
-        'vvssh user@host': '然後在遠端執行 vivi，畫面會出現在這裡。',
+        'vyu photo.jpg': '一張圖片，以完整解析度內嵌顯示。',
+        'vyu clip.mkv': 'H.264 影片連同同步的音訊，在終端機網格中播放。',
+        'vvssh user@host': '然後在遠端執行 vyu，畫面會出現在這裡。',
       },
     },
     pty: {
@@ -202,7 +202,7 @@ const zhHant: Messages = {
       },
       ssh: {
         title: '透過 SSH 傳輸媒體',
-        body: '`vvssh` 會把你的 Vivid 端點轉發到遠端 shell 中。在伺服器上執行 `vivi`，畫面就出現在你的筆電上。不需要 X 轉發，也不用複製檔案。',
+        body: '`vvssh` 會把你的 Vivid 端點轉發到遠端 shell 中。在伺服器上執行 `vyu`，畫面就出現在你的筆電上。不需要 X 轉發，也不用複製檔案。',
         note: '根密鑰透過受保護的 stdin 通道傳入一個僅擁有者可讀的檔案，絕不會出現在 SSH 或遠端 shell 的引數裡。',
       },
       automation: {
@@ -259,7 +259,7 @@ const zhHant: Messages = {
     install: {
       eyebrow: '開始使用',
       title: '安裝整個套件。',
-      lede: 'Vivido 內附 vvssh。在 Windows 與 macOS 上，已簽署的安裝程式還會一併裝好 Vivida、vvmux、vivi 與 vvrd。',
+      lede: 'Vivido 內附 vvssh。在 Windows 與 macOS 上，已簽署的安裝程式還會一併裝好 Vivida、vvmux、vyu 與 vvrd。',
       body: '所有元件皆免費，並採用 Apache-2.0 授權。如果你比較想從原始碼建置，儲存庫是一組 Cargo 專案——每一個都可以單獨建置。',
       browse: '瀏覽原始碼',
     },
@@ -314,7 +314,7 @@ const zhHant: Messages = {
       config: { label: 'vivido.toml 參考', blurb: '每個區段及其內建預設值。' },
       docs: { label: '自動化介面', blurb: 'vivido msg 能觀察與操控什麼。' },
       vvmux: { label: 'vvmux', blurb: '卸離工作階段，保留媒體。' },
-      vivi: { label: 'Vivi', blurb: '把媒體放上螢幕最快的方式。' },
+      vyu: { label: 'Vyu', blurb: '把媒體放上螢幕最快的方式。' },
     },
   },
 
@@ -407,16 +407,16 @@ const zhHant: Messages = {
     viewSource: '檢視原始碼',
   },
 
-  vivi: {
-    eyebrow: 'Vivi · Vivid 1.5 生產端',
+  vyu: {
+    eyebrow: 'Vyu · Vivid 1.5 生產端',
     title: '從檔案到==你的終端機==，最短的一條路。',
-    lede: 'Vivi 會檢查圖片以及任何 FFmpeg 支援的媒體，然後提交給 Vivid 呈現端。全雙工控制、流量控制、預先緩衝、可見性與關鍵影格復原都由它處理，你只需要輸入一個檔名。',
+    lede: 'Vyu 會檢查圖片以及任何 FFmpeg 支援的媒體，然後提交給 Vivid 呈現端。全雙工控制、流量控制、預先緩衝、可見性與關鍵影格復原都由它處理，你只需要輸入一個檔名。',
     usageTitle: '四種你真正會用到的方式。',
     usage: {
-      'vivi photo.png': '一張圖片，內嵌在終端機網格中。',
-      'vivi clip.mkv': '影片連同它的音軌，共用同一個時鐘。',
-      'vivi song.mp3': '只有音訊——沒有視窗，沒有播放器。',
-      'vivi -z 1.5 photo.webp clip.mp4': '一份播放清單，放大到 150%。',
+      'vyu photo.png': '一張圖片，內嵌在終端機網格中。',
+      'vyu clip.mkv': '影片連同它的音軌，共用同一個時鐘。',
+      'vyu song.mp3': '只有音訊——沒有視窗，沒有播放器。',
+      'vyu -z 1.5 photo.webp clip.mp4': '一份播放清單，放大到 150%。',
     },
     featuresHeading: '它能處理什麼',
     features: [
@@ -428,7 +428,7 @@ const zhHant: Messages = {
       '流量控制、隨可見性暫停與繼續、預先緩衝，以及關鍵影格復原',
     ],
     formatsHeading: '支援的格式',
-    buildNote: 'Vivi 在建置時需要 FFmpeg 開發函式庫。在 macOS 上執行 `brew install ffmpeg pkg-config` 即可。',
+    buildNote: 'Vyu 在建置時需要 FFmpeg 開發函式庫。在 macOS 上執行 `brew install ffmpeg pkg-config` 即可。',
   },
 
   vvrd: {
@@ -492,7 +492,7 @@ const zhHant: Messages = {
     },
     quickstart: {
       packages:
-        'Vivido 是一個 Cargo 套件，會同時安裝終端機與 `vvssh`。Vivi 是另一個獨立的套件，因為使用終端機並不需要媒體生產端。',
+        'Vivido 是一個 Cargo 套件，會同時安裝終端機與 `vvssh`。Vyu 是另一個獨立的套件，因為使用終端機並不需要媒體生產端。',
       discovery:
         'Vivido 會把 `VIVID_ENDPOINT_CONTROL` 和每個視窗各自的根密鑰匯出到它啟動的每一個 shell 中。生產端從環境變數中探索端點——不需要任何設定，也不用挑選連接埠。',
       installer:
@@ -505,7 +505,7 @@ const zhHant: Messages = {
     },
     model: {
       roles:
-        '**生產端**提交媒體。**呈現端**負責驗證、定位、渲染並播放它。Vivido 是參考呈現端；Vivi、vvcam、vvrd、vvland 以及你自己的程式碼都是生產端。',
+        '**生產端**提交媒體。**呈現端**負責驗證、定位、渲染並播放它。Vivido 是參考呈現端；Vyu、vvcam、vvrd、vvland 以及你自己的程式碼都是生產端。',
       lanesTitle: '兩條通道，而不是一條',
       lanes:
         '一般的終端機 I/O 留在 PTY 上。圖片、編碼後的影片與音訊走經過驗證的旁路通道。媒體位元組永遠不會經過 PTY——只有一個有界的、經過驗證的錨點標記會經過，呈現端正是藉此得知某個表面屬於文字中的哪個位置。',
@@ -563,11 +563,11 @@ const zhHant: Messages = {
     },
     remote: {
       plainSsh:
-        '只用一般的 `ssh` 是不夠的：遠端 shell 無法連到你本機的端點，OpenSSH 也不會把探索用的環境變數帶過去。遇到這種情況，Vivi 會明確告訴你，而不是莫名其妙地失敗。',
+        '只用一般的 `ssh` 是不夠的：遠端 shell 無法連到你本機的端點，OpenSSH 也不會把探索用的環境變數帶過去。遇到這種情況，Vyu 會明確告訴你，而不是莫名其妙地失敗。',
       vvssh:
         '`vvssh` 就是解決這個問題的包裝程式。在 POSIX 伺服器上，它會建立遠端 Unix socket 監聽端；在 Windows 伺服器上，則改為反向轉發 loopback TCP。非 loopback 的 TCP 端點會被拒絕。根密鑰透過一條受保護的 stdin 設定連線，寫入一個僅擁有者可存取的暫存檔，登入 shell 讀取後隨即將其刪除——它絕不會出現在 SSH 或遠端 shell 的引數裡。',
       requirements:
-        'POSIX 伺服器需要啟用 `AllowStreamLocalForwarding`；Windows 伺服器需要啟用 `AllowTcpForwarding`。遠端主機需要安裝 `vivi`，但不需要顯示伺服器，也不需要音訊裝置。',
+        'POSIX 伺服器需要啟用 `AllowStreamLocalForwarding`；Windows 伺服器需要啟用 `AllowTcpForwarding`。遠端主機需要安裝 `vyu`，但不需要顯示伺服器，也不需要音訊裝置。',
       tabs: { remote: '遠端', nested: '巢狀' },
       sample: {
         remote: '透過 SSH 傳輸媒體。請在 Vivido 內的 shell 中執行。',
@@ -589,7 +589,7 @@ const zhHant: Messages = {
         vivid_sdk: '全雙工 SDK。crate 根是生產端；呈現端角色需透過一個 feature 旗標啟用。',
         vivid_gateway: '重新發起（re-origination）核心，供那些終結一個工作階段並發起新工作階段的閘道使用。',
         vivido: '終端機模擬器兼參考呈現端，另含 vvssh。',
-        vivi: '命令列媒體生產端。',
+        vyu: '命令列媒體生產端。',
         vvmux: '可卸離的多工器，每個窗格帶一個虛擬呈現端。',
         vivida: '內嵌 Vivido 窗格的工作區外殼。',
       },
@@ -722,11 +722,11 @@ const zhHant: Messages = {
       producer: '撰寫你自己的生產端',
     },
     firstImage: {
-      run: '開啟 Vivido，然後對任何一個圖片檔執行 Vivi。整篇教學就這麼多——沒有任何設定步驟。',
+      run: '開啟 Vivido，然後對任何一個圖片檔執行 Vyu。整篇教學就這麼多——沒有任何設定步驟。',
       formats:
-        'PNG 與 JPEG 會以原始位元組提交；其他格式會先轉換為 RGBA。用 `-z` 縮放顯示結果，傳入多個檔案則可以逐一瀏覽：`vivi -z 1.5 a.webp b.png`。',
+        'PNG 與 JPEG 會以原始位元組提交；其他格式會先轉換為 RGBA。用 `-z` 縮放顯示結果，傳入多個檔案則可以逐一瀏覽：`vyu -z 1.5 a.webp b.png`。',
       noEndpoint:
-        '如果 Vivi 回報 `VIVID_ENDPOINT_CONTROL` 未設定，表示你不在 Vivido 的 shell 裡。這則訊息是預期行為，不是 bug——可以用 `--dry-run` 在沒有呈現端的情況下檢查檔案。',
+        '如果 Vyu 回報 `VIVID_ENDPOINT_CONTROL` 未設定，表示你不在 Vivido 的 shell 裡。這則訊息是預期行為，不是 bug——可以用 `--dry-run` 在沒有呈現端的情況下檢查檔案。',
     },
     video: {
       clock:
@@ -736,7 +736,7 @@ const zhHant: Messages = {
     },
     vvssh: {
       start:
-        '從 Vivido **內部**的 shell 出發，用 `vvssh` 取代 `ssh`。在遠端主機上安裝 `vivi`；它不需要顯示伺服器，也不需要音訊裝置。',
+        '從 Vivido **內部**的 shell 出發，用 `vvssh` 取代 `ssh`。在遠端主機上安裝 `vyu`；它不需要顯示伺服器，也不需要音訊裝置。',
       arrives: '畫面出現在你的筆電上。沒有複製任何東西，也沒有用到 X 轉發。',
       heavyTitle: '當媒體流量很大時',
       heavy:

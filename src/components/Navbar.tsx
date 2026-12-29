@@ -9,7 +9,7 @@ const PRODUCTS = [
   { id: 'vivido', to: '/vivido', name: 'Vivido' },
   { id: 'vivida', to: '/vivida', name: 'Vivida' },
   { id: 'vvmux', to: '/vvmux', name: 'vvmux' },
-  { id: 'vivi', to: '/vivi', name: 'Vivi' },
+  { id: 'vyu', to: '/vyu', name: 'Vyu' },
   { id: 'vvrd', to: '/vvrd', name: 'vvrd' },
   { id: 'plugins', to: '/vvmux/plugins', name: undefined },
 ] as const
